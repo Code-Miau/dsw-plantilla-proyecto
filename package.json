@@ -1,0 +1,18 @@
+{
+  "name": "dsw-proyecto",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Proyecto integrador de Desarrollo de servicios web",
+  "scripts": {
+    "dev": "node --watch --env-file=.env src/servidor.ts",
+    "build": "tsc",
+    "start": "node dist/servidor.js",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
